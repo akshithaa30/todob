@@ -1,0 +1,251 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.example:todo-backend >----------------------
+[INFO] Building todo-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ todo-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ todo-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 14 source files with javac [debug parameters release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[11,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[12,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[13,41] package org.springframework.security.core does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[14,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[15,52] package org.springframework.security.crypto.password does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[24,5] cannot find symbol
+  symbol:   class AuthenticationManager
+  location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[30,5] cannot find symbol
+  symbol:   class PasswordEncoder
+  location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[5,41] package org.springframework.security.core does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[6,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[25,36] cannot find symbol
+  symbol:   class Authentication
+  location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[9,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[10,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[8,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[9,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[10,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[11,55] package org.springframework.security.web.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[5,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[6,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[7,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[12,48] cannot find symbol
+  symbol: class UserDetailsService
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[21,12] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[21,64] cannot find symbol
+  symbol:   class UsernameNotFoundException
+  location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[5,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[6,83] package org.springframework.security.config.annotation.authentication.configuration does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[7,67] package org.springframework.security.config.annotation.web.builders does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[8,48] package org.springframework.security.config.http does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[9,50] package org.springframework.security.crypto.bcrypt does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[10,52] package org.springframework.security.crypto.password does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[11,40] package org.springframework.security.web does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[12,55] package org.springframework.security.web.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[28,12] cannot find symbol
+  symbol:   class PasswordEncoder
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[33,56] cannot find symbol
+  symbol:   class AuthenticationConfiguration
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[33,12] cannot find symbol
+  symbol:   class AuthenticationManager
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[38,44] cannot find symbol
+  symbol:   class HttpSecurity
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[38,12] cannot find symbol
+  symbol:   class SecurityFilterChain
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[37,9] cannot find symbol
+  symbol:   class Authentication
+  location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[38,21] cannot find symbol
+  symbol:   class UsernamePasswordAuthenticationToken
+  location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[40,9] cannot find symbol
+  symbol:   variable SecurityContextHolder
+  location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[26,9] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[26,38] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,9] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,36] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,49] cannot find symbol
+  symbol:   variable SecurityContextHolder
+  location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[34,17] cannot find symbol
+  symbol:   class UserDetails
+  location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[35,17] cannot find symbol
+  symbol:   class UsernamePasswordAuthenticationToken
+  location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[35,74] cannot find symbol
+  symbol:   class UsernamePasswordAuthenticationToken
+  location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[37,47] cannot find symbol
+  symbol:   class WebAuthenticationDetailsSource
+  location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[39,17] cannot find symbol
+  symbol:   variable SecurityContextHolder
+  location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[20,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[23,40] cannot find symbol
+  symbol:   class UsernameNotFoundException
+  location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[25,65] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[29,20] cannot find symbol
+  symbol:   class BCryptPasswordEncoder
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[41,77] cannot find symbol
+  symbol:   variable SessionCreationPolicy
+  location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[46,45] cannot find symbol
+  symbol:   class UsernamePasswordAuthenticationFilter
+  location: class com.example.todobackend.security.SecurityConfig
+[INFO] 54 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.155 s
+[INFO] Finished at: 2026-03-25T21:38:45+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project todo-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[11,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[12,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[13,41] package org.springframework.security.core does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[14,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[15,52] package org.springframework.security.crypto.password does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[24,5] cannot find symbol
+[ERROR]   symbol:   class AuthenticationManager
+[ERROR]   location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[30,5] cannot find symbol
+[ERROR]   symbol:   class PasswordEncoder
+[ERROR]   location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[5,41] package org.springframework.security.core does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[6,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[25,36] cannot find symbol
+[ERROR]   symbol:   class Authentication
+[ERROR]   location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[9,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[10,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[8,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[9,49] package org.springframework.security.core.context does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[10,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[11,55] package org.springframework.security.web.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[5,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[6,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[7,53] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[12,48] cannot find symbol
+[ERROR]   symbol: class UserDetailsService
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[21,12] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[21,64] cannot find symbol
+[ERROR]   symbol:   class UsernameNotFoundException
+[ERROR]   location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[5,51] package org.springframework.security.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[6,83] package org.springframework.security.config.annotation.authentication.configuration does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[7,67] package org.springframework.security.config.annotation.web.builders does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[8,48] package org.springframework.security.config.http does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[9,50] package org.springframework.security.crypto.bcrypt does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[10,52] package org.springframework.security.crypto.password does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[11,40] package org.springframework.security.web does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[12,55] package org.springframework.security.web.authentication does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[28,12] cannot find symbol
+[ERROR]   symbol:   class PasswordEncoder
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[33,56] cannot find symbol
+[ERROR]   symbol:   class AuthenticationConfiguration
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[33,12] cannot find symbol
+[ERROR]   symbol:   class AuthenticationManager
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[38,44] cannot find symbol
+[ERROR]   symbol:   class HttpSecurity
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[38,12] cannot find symbol
+[ERROR]   symbol:   class SecurityFilterChain
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[37,9] cannot find symbol
+[ERROR]   symbol:   class Authentication
+[ERROR]   location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[38,21] cannot find symbol
+[ERROR]   symbol:   class UsernamePasswordAuthenticationToken
+[ERROR]   location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/AuthController.java:[40,9] cannot find symbol
+[ERROR]   symbol:   variable SecurityContextHolder
+[ERROR]   location: class com.example.todobackend.controller.AuthController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[26,9] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtUtils.java:[26,38] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.security.JwtUtils
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,9] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,36] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/controller/TaskController.java:[26,49] cannot find symbol
+[ERROR]   symbol:   variable SecurityContextHolder
+[ERROR]   location: class com.example.todobackend.controller.TaskController
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[34,17] cannot find symbol
+[ERROR]   symbol:   class UserDetails
+[ERROR]   location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[35,17] cannot find symbol
+[ERROR]   symbol:   class UsernamePasswordAuthenticationToken
+[ERROR]   location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[35,74] cannot find symbol
+[ERROR]   symbol:   class UsernamePasswordAuthenticationToken
+[ERROR]   location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[37,47] cannot find symbol
+[ERROR]   symbol:   class WebAuthenticationDetailsSource
+[ERROR]   location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/JwtAuthFilter.java:[39,17] cannot find symbol
+[ERROR]   symbol:   variable SecurityContextHolder
+[ERROR]   location: class com.example.todobackend.security.JwtAuthFilter
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[20,5] method does not override or implement a method from a supertype
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[23,40] cannot find symbol
+[ERROR]   symbol:   class UsernameNotFoundException
+[ERROR]   location: class com.example.todobackend.security.UserDetailsServiceImpl
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/UserDetailsServiceImpl.java:[25,65] package org.springframework.security.core.userdetails does not exist
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[29,20] cannot find symbol
+[ERROR]   symbol:   class BCryptPasswordEncoder
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[41,77] cannot find symbol
+[ERROR]   symbol:   variable SessionCreationPolicy
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] /C:/Users/HP/.gemini/antigravity/scratch/todo-backend/src/main/java/com/example/todobackend/security/SecurityConfig.java:[46,45] cannot find symbol
+[ERROR]   symbol:   class UsernamePasswordAuthenticationFilter
+[ERROR]   location: class com.example.todobackend.security.SecurityConfig
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

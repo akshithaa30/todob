@@ -1,0 +1,14 @@
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\controller\AuthController.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\controller\TaskController.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\dto\JwtResponse.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\dto\LoginRequest.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\dto\SignupRequest.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\entity\Task.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\entity\User.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\repository\TaskRepository.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\repository\UserRepository.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\security\JwtAuthFilter.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\security\JwtUtils.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\security\SecurityConfig.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\security\UserDetailsServiceImpl.java
+C:\Users\HP\.gemini\antigravity\scratch\todo-backend\src\main\java\com\example\todobackend\TodoBackendApplication.java
